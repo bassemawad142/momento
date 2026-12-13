@@ -765,3 +765,52 @@ button, input, select, textarea {
     }
 
 }
+
+
+/* LANGUAGE SWITCH */
+.language-toggle {
+    border: 1px solid var(--rose);
+    background: #fff;
+    color: var(--rose-dark);
+    border-radius: 22px;
+    min-width: 48px;
+    padding: 7px 13px;
+    font-size: 12px;
+    font-weight: 800;
+    cursor: pointer;
+    transition: .2s ease;
+}
+.language-toggle:hover { background: var(--rose); color: #fff; }
+
+/* English layout direction */
+html[dir="ltr"] body { direction: ltr; }
+html[dir="ltr"] .site-header { direction: ltr; }
+html[dir="ltr"] .main-nav { direction: ltr; }
+html[dir="ltr"] .hero-content { text-align: left; }
+html[dir="ltr"] .hero-overlay {
+    background: linear-gradient(90deg, #1c171a9c, #1c171a35 75%),
+                linear-gradient(0deg, #1c171a50, transparent 65%);
+}
+html[dir="ltr"] .slider-controls { left: auto; right: 8%; }
+html[dir="ltr"] .hero-note { right: auto; left: 8%; }
+html[dir="ltr"] .intro-copy { text-align: left; }
+html[dir="ltr"] .intro-image { padding: 0 35px 35px 0; }
+html[dir="ltr"] .intro-image:before { left: auto; right: 0; }
+html[dir="ltr"] .image-stamp { right: auto; left: -15px; }
+html[dir="ltr"] .check-list { padding-left: 0; }
+html[dir="ltr"] .check-list li:before { margin-left: 0; margin-right: 10px; }
+html[dir="ltr"] .service-info { text-align: left; }
+html[dir="ltr"] .service-info > span { left: auto; right: 22px; }
+html[dir="ltr"] .quote-band,
+html[dir="ltr"] .section-heading { text-align: center; }
+html[dir="ltr"] .site-footer { direction: ltr; }
+html[dir="ltr"] .floating-whatsapp { left: auto; right: 22px; }
+html[dir="ltr"] .text-link span { margin-right: 0; margin-left: 8px; }
+
+@media (max-width: 650px) {
+    html[dir="ltr"] .main-nav { right: 0; left: 0; }
+    html[dir="ltr"] .intro-image { padding: 0 0 35px 0; }
+    html[dir="ltr"] .image-stamp { left: auto; right: -10px; }
+    html[dir="ltr"] .slider-controls { right: 7%; }
+    html[dir="ltr"] .hero-content { text-align: left; }
+}
