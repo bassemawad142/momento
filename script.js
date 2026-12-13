@@ -1,4 +1,3 @@
-
 // ==========================================
 // 1. بيانات التواصل
 // ==========================================
@@ -317,8 +316,14 @@ function setLanguage(language) {
     document.querySelectorAll("[data-i18n]").forEach(element => {
         const key = element.dataset.i18n;
         if (dictionary[key] !== undefined) {
-            if (element.tagName === "IMG") element.alt = dictionary[key];
-            else element.textContent = dictionary[key];
+            if (element.tagName === "IMG") {
+                element.alt = dictionary[key];
+            } else if (key === "brand" && element.firstChild && element.firstChild.nodeType === Node.TEXT_NODE) {
+                // Update the brand text without removing its decorative <b> element.
+                element.firstChild.textContent = dictionary[key] + " ";
+            } else {
+                element.textContent = dictionary[key];
+            }
         }
     });
 
@@ -360,6 +365,4 @@ let savedLanguage = "ar";
 try { savedLanguage = localStorage.getItem("momento-language") || "ar"; } catch (error) {}
 setLanguage(savedLanguage);
 
-    year.textContent = new Date().getFullYear();
 
-}
