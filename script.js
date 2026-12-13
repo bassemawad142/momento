@@ -299,3 +299,67 @@ if (year) {
     year.textContent = new Date().getFullYear();
 
 }
+
+
+// ==========================================
+// 6. ARABIC / ENGLISH LANGUAGE SWITCH
+// ==========================================
+const translations = {"ar":{"brand":"مومنتو","nav_home":"الرئيسية","nav_about":"من أنا","nav_services":"خدماتنا","nav_contact":"تواصل معنا","header_cta":"احجز مناسبتك","hero_eyebrow":"نحوّل مناسبتك إلى ذكرى","hero_title":"تفاصيل صغيرة…<br><em>وفرحة كبيرة</em>","hero_desc":"تنسيق حفلات وبالونات وديكورات للمناسبات، بتصميم يناسب ذوقك ويخلّي يومك استثنائي.","hero_primary":"اطلب تنسيق مناسبتك","hero_secondary":"اكتشف خدماتنا","hero_note":"نصنع أجواءً تشبه فرحتك <span>♡</span>","about_image":"تجهيز احتفال وديكورات مناسبة","stamp_title":"كل فرحة","stamp_subtitle":"لها لمستها","about_eyebrow":"أهلاً بك في عالم الفرح","about_title":"منسّق مناسبات،<br><em>وشغفي أصنع لحظات مميزة</em>","about_desc":"أهتم بتفاصيل مناسبتك من أول فكرة إلى آخر لمسة. أقدّم تنسيقات بالونات وديكورات وتجهيزات تناسب طبيعة المناسبة وميزانيتك، عشان تعيش اللحظة وتستمتع بفرحتك بدون قلق.","about_point1":"تصميمات حسب ذوقك وألوانك المفضلة","about_point2":"اهتمام بالتفاصيل وترتيب المكان","about_point3":"تنسيقات تناسب مختلف المناسبات والميزانيات","about_link":"خلّينا نخطط لفرحتك <span>←</span>","services_eyebrow":"خدماتنا","services_title":"مناسبتك تستاهل <em>أجمل تنسيق</em>","services_desc":"اختار المناسبة، وسيب علينا مهمة تحويل المكان لأجواء مليانة بهجة.","service1_title":"أعياد الميلاد","service1_desc":"ديكورات وبالونات وثيمات مميزة للكبار والصغار.","service2_title":"حفلات التخرج","service2_desc":"احتفل بإنجازك مع تنسيق يعكس فرحتك وفخرك.","service3_title":"الخطوبة والمناسبات","service3_desc":"لمسات أنيقة وأجواء جميلة للحظاتكم الخاصة.","service4_title":"تنسيق البالونات","service4_desc":"أقواس وخلفيات وباقات بالونات بألوان تختارها.","service5_title":"طاولات الضيافة","service5_desc":"تنسيق طاولات الحلويات والضيافة بشكل جذاب.","service6_title":"افتتاحات وفعاليات","service6_desc":"تجهيزات استقبال وديكورات تناسب علامتك وفعاليتك.","quote_text":"أنت عليك تختار المناسبة…<br><strong>وعلينا نخليها ما تتنسيش.</strong>","quote_button":"ابدأ الحجز","footer_brand":"<span class=\"brand-mark\">✦</span><span>مومنتو</span>","footer_text":"نرتّب التفاصيل… لتبقى الذكريات.","whatsapp_label":"تواصل معنا عبر واتساب"},"en":{"brand":"Momento","nav_home":"Home","nav_about":"About","nav_services":"Services","nav_contact":"Contact","header_cta":"Book Your Event","hero_eyebrow":"Turning your moments into memories","hero_title":"Little details…<br><em>Big celebrations</em>","hero_desc":"Event planning, balloon styling and beautiful decorations designed around your taste and your special day.","hero_primary":"Plan Your Event","hero_secondary":"Explore Services","hero_note":"Creating an atmosphere as special as your celebration <span>♡</span>","about_image":"Beautifully styled celebration setup","stamp_title":"Every moment","stamp_subtitle":"deserves a touch","about_eyebrow":"Welcome to the world of celebrations","about_title":"Your event planner,<br><em>passionate about memorable moments</em>","about_desc":"I take care of every detail, from the first idea to the final touch. I create balloon arrangements, decorations and event setups tailored to your occasion, style and budget—so you can enjoy every moment without the stress.","about_point1":"Designs tailored to your style and favorite colors","about_point2":"Careful attention to every detail and the venue","about_point3":"Packages for different occasions and budgets","about_link":"Let’s plan your celebration <span>→</span>","services_eyebrow":"What We Do","services_title":"Your occasion deserves <em>a beautiful setup</em>","services_desc":"Choose your occasion and let us transform the space into a joyful celebration.","service1_title":"Birthday Parties","service1_desc":"Creative decorations, balloons and themes for all ages.","service2_title":"Graduation Parties","service2_desc":"Celebrate your achievement with a setup that reflects your pride.","service3_title":"Engagements & Special Events","service3_desc":"Elegant touches and beautiful styling for your special moments.","service4_title":"Balloon Decorations","service4_desc":"Balloon arches, backdrops and bouquets in colors of your choice.","service5_title":"Dessert & Guest Tables","service5_desc":"Beautiful styling for dessert tables and hospitality setups.","service6_title":"Openings & Events","service6_desc":"Welcoming setups and decorations tailored to your brand and event.","quote_text":"You choose the occasion…<br><strong>We make it unforgettable.</strong>","quote_button":"Start Booking","footer_brand":"<span class=\"brand-mark\">✦</span><span>Momento</span>","footer_text":"We style the details… you keep the memories.","whatsapp_label":"Contact us on WhatsApp"}};
+
+function setLanguage(language) {
+    const lang = language === "en" ? "en" : "ar";
+    const dictionary = translations[lang];
+
+    document.documentElement.lang = lang;
+    document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
+    document.body.classList.toggle("english", lang === "en");
+
+    document.querySelectorAll("[data-i18n]").forEach(element => {
+        const key = element.dataset.i18n;
+        if (dictionary[key] !== undefined) {
+            if (element.tagName === "IMG") element.alt = dictionary[key];
+            else element.textContent = dictionary[key];
+        }
+    });
+
+    document.querySelectorAll("[data-i18n-html]").forEach(element => {
+        const key = element.dataset.i18nHtml;
+        if (dictionary[key] !== undefined) element.innerHTML = dictionary[key];
+    });
+
+    const toggle = document.getElementById("languageToggle");
+    if (toggle) {
+        toggle.textContent = lang === "ar" ? "EN" : "عربي";
+        toggle.setAttribute("aria-label", lang === "ar" ? "Switch to English" : "التبديل إلى العربية");
+    }
+
+    document.title = lang === "ar" ? "مومنتو | تنسيق حفلات ومناسبات" : "Momento | Event Planning & Decoration";
+    const description = document.querySelector('meta[name="description"]');
+    if (description) description.content = lang === "ar"
+        ? "تنسيق حفلات ومناسبات، بالونات، أعياد ميلاد، تخرج وافتتاحات بتفاصيل تصنع ذكرى جميلة."
+        : "Event planning, balloon decorations, birthdays, graduations and special celebrations styled with care.";
+
+    // Translate image descriptions and accessible controls.
+    document.querySelectorAll(".gallery-prev").forEach(el => el.setAttribute("aria-label", lang === "ar" ? "الصورة السابقة" : "Previous image"));
+    document.querySelectorAll(".gallery-next").forEach(el => el.setAttribute("aria-label", lang === "ar" ? "الصورة التالية" : "Next image"));
+    document.querySelectorAll(".gallery-dots button").forEach((el, i) => el.setAttribute("aria-label", lang === "ar" ? `عرض الصورة ${i+1}` : `Show image ${i+1}`));
+    document.querySelectorAll(".slider-dots button").forEach((el, i) => el.setAttribute("aria-label", lang === "ar" ? `عرض الصورة ${i+1}` : `Show slide ${i+1}`));
+
+    try { localStorage.setItem("momento-language", lang); } catch (error) {}
+}
+
+const languageToggle = document.getElementById("languageToggle");
+if (languageToggle) {
+    languageToggle.addEventListener("click", () => {
+        const nextLanguage = document.documentElement.lang === "ar" ? "en" : "ar";
+        setLanguage(nextLanguage);
+    });
+}
+
+let savedLanguage = "ar";
+try { savedLanguage = localStorage.getItem("momento-language") || "ar"; } catch (error) {}
+setLanguage(savedLanguage);
+
+    year.textContent = new Date().getFullYear();
+
+}
