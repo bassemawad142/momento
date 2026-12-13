@@ -1,163 +1,158 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<!DOCTYPE html>
+
+<html dir="rtl" lang="ar">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="تنسيق حفلات ومناسبات، بالونات، أعياد ميلاد، تخرج وافتتاحات بتفاصيل تصنع ذكرى جميلة.">
-  <title>مومنتو | تنسيق حفلات ومناسبات</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="تنسيق حفلات ومناسبات، بالونات، أعياد ميلاد، تخرج وافتتاحات بتفاصيل تصنع ذكرى جميلة." name="description"/>
+<title>مومنتو | تنسيق حفلات ومناسبات</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="style.css" rel="stylesheet"/>
 </head>
 <body>
-  <header class="site-header">
-    <a class="brand" href="#home" aria-label="العودة للرئيسية">
-      <span>Momento <b></b></span>
-    </a>
-    <button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة" aria-expanded="false">☰</button>
-    <nav class="main-nav" id="mainNav">
-      <a href="#home">الرئيسية</a>
-      <a href="#about">من أنا</a>
-      <a href="#services">خدماتنا</a>
-      <a href="https://wa.me/966594765036" target="_blank" rel="noopener">تواصل معنا</a>
-    </nav>
-    <a class="header-cta" href="https://wa.me/966594765036" target="_blank" rel="noopener">احجز مناسبتك</a>
-  </header>
-
-  <main>
-    <section class="hero" id="home" aria-label="الواجهة الرئيسية">
-      <div class="hero-slides">
-        <div class="hero-slide active" style="background-image: url('images/image1.jpg')"></div>
-        <div class="hero-slide" style="background-image: url('images/image2.jpeg')"></div>
-        <div class="hero-slide" style="background-image: url('images/image3.jpg')"></div>
-      </div>
-      <div class="hero-overlay"></div>
-      <div class="hero-content">
-        <span class="eyebrow">نحوّل مناسبتك إلى ذكرى</span>
-        <h1>تفاصيل صغيرة…<br><em>وفرحة كبيرة</em></h1>
-        <p>تنسيق حفلات وبالونات وديكورات للمناسبات، بتصميم يناسب ذوقك ويخلّي يومك استثنائي.</p>
-        <div class="hero-actions">
-          <a class="btn btn-primary" href="https://wa.me/966594765036" target="_blank" rel="noopener">اطلب تنسيق مناسبتك</a>
-          <a class="btn btn-ghost" href="#services">اكتشف خدماتنا</a>
-        </div>
-      </div>
-      <div class="slider-controls">
-        <button id="prevSlide" aria-label="الصورة السابقة">‹</button>
-        <div class="slider-dots" id="sliderDots" aria-label="اختيار صورة"></div>
-        <button id="nextSlide" aria-label="الصورة التالية">›</button>
-      </div>
-      <div class="hero-note">نصنع أجواءً تشبه فرحتك <span>♡</span></div>
-    </section>
-
-    <section class="intro section" id="about">
-      <div class="intro-image">
-        <img src="images/image4.jpg" alt="تجهيز احتفال وديكورات مناسبة">
-        <div class="image-stamp"><strong>كل فرحة</strong><span>لها لمستها</span></div>
-      </div>
-      <div class="intro-copy">
-        <span class="eyebrow">أهلاً بك في عالم الفرح</span>
-        <h2> منسّق مناسبات،<br><em>وشغفي أصنع لحظات مميزة</em></h2>
-        <p>أهتم بتفاصيل مناسبتك من أول فكرة إلى آخر لمسة. أقدّم تنسيقات بالونات وديكورات وتجهيزات تناسب طبيعة المناسبة وميزانيتك، عشان تعيش اللحظة وتستمتع بفرحتك بدون قلق.</p>
-        <ul class="check-list">
-          <li>تصميمات حسب ذوقك وألوانك المفضلة</li>
-          <li>اهتمام بالتفاصيل وترتيب المكان</li>
-          <li>تنسيقات تناسب مختلف المناسبات والميزانيات</li>
-        </ul>
-        <a class="text-link" href="https://wa.me/966594765036" target="_blank" rel="noopener">خلّينا نخطط لفرحتك <span>←</span></a>
-      </div>
-    </section>
-
-    <section class="services section" id="services">
-      <div class="section-heading">
-        <span class="eyebrow">خدماتنا</span>
-        <h2>مناسبتك تستاهل <em>أجمل تنسيق</em></h2>
-        <p>اختار المناسبة، وسيب علينا مهمة تحويل المكان لأجواء مليانة بهجة.</p>
-      </div>
-      <div class="service-grid">
-        <article class="service-card">
-          <div class="service-gallery" data-images="images/image3.jpg |images/image4.png |images/image9.jpeg">
-            <img class="gallery-image" src="images/image3.jpg" alt="تنسيق عيد ميلاد بالبالونات">
-            <div class="gallery-controls">
-              <button class="gallery-prev" type="button" aria-label="الصورة السابقة">‹</button>
-              <div class="gallery-dots"></div>
-              <button class="gallery-next" type="button" aria-label="الصورة التالية">›</button>
-            </div>
-          </div>
-          <div class="service-info"><span>01</span><h3>أعياد الميلاد</h3><p>ديكورات وبالونات وثيمات مميزة للكبار والصغار.</p></div>  
-        </article>
-        <article class="service-card">
-          <div class="service-gallery" data-images="images/image14.jpg |images/image13.jpg |image/image14.jpg">
-            <img class="gallery-image" src="images/image14.jpg" alt="تنسيق حفلة تخرج">
-            <div class="gallery-controls">
-              <button class="gallery-prev" type="button" aria-label="الصورة السابقة">‹</button>
-              <div class="gallery-dots"></div>
-              <button class="gallery-next" type="button" aria-label="الصورة التالية">›</button>
-            </div>
-          </div>
-            
-          <div class="service-info"><span>02</span><h3>حفلات التخرج</h3><p>احتفل بإنجازك مع تنسيق يعكس فرحتك وفخرك.</p></div>
-        </article>
-        <article class="service-card">
-          <div class="service-gallery" data-images="images/baloon1.jpeg|images/image10.jpeg|images/image11.jpeg">
-            <img class="gallery-image" src="images/baloon1.jpeg" alt="تنسيق حفلات ومناسبات">
-            <div class="gallery-controls">
-              <button class="gallery-prev" type="button" aria-label="الصورة السابقة">‹</button>
-              <div class="gallery-dots"></div>
-              <button class="gallery-next" type="button" aria-label="الصورة التالية">›</button>
-            </div>
-          </div>
-          <div class="service-info"><span>03</span><h3>الخطوبة والمناسبات</h3><p>لمسات أنيقة وأجواء جميلة للحظاتكم الخاصة.</p></div>
-        </article>
-        <article class="service-card">
-          <div class="service-gallery" data-images="images/image12.jpeg|images/image7-2.jpeg|images/image7-3.jpeg|images/image7-4.jpeg">
-            <img class="gallery-image" src="images/image12.jpeg" alt="ديكورات بالونات">
-            <div class="gallery-controls">
-              <button class="gallery-prev" type="button" aria-label="الصورة السابقة">‹</button>
-              <div class="gallery-dots"></div>
-              <button class="gallery-next" type="button" aria-label="الصورة التالية">›</button>
-            </div>
-          </div>
-          <div class="service-info"><span>04</span><h3>تنسيق البالونات</h3><p>أقواس وخلفيات وباقات بالونات بألوان تختارها.</p></div>
-        </article>
-        <article class="service-card">
-          <div class="service-gallery" data-images="images/table1.jpg|images/table 3.jpg|images/table 4.jpg">
-            <img class="gallery-image" src="images/table1.jpg" alt="تجهيز طاولة احتفال">
-            <div class="gallery-controls">
-              <button class="gallery-prev" type="button" aria-label="الصورة السابقة">‹</button>
-              <div class="gallery-dots"></div>
-              <button class="gallery-next" type="button" aria-label="الصورة التالية">›</button>
-            </div>
-          </div>
-          <div class="service-info"><span>05</span><h3>طاولات الضيافة</h3><p>تنسيق طاولات الحلويات والضيافة بشكل جذاب.</p></div>
-        </article>
-        <article class="service-card">
-          <div class="service-gallery" data-images="images/table2.jpg|images/table2-2.jpg|images/table2-3.jpg|images/table2-4.jpg">
-            <img class="gallery-image" src="images/table2.jpg" alt="تجهيز افتتاح وفعالية">
-            <div class="gallery-controls">
-              <button class="gallery-prev" type="button" aria-label="الصورة السابقة">‹</button>
-              <div class="gallery-dots"></div>
-              <button class="gallery-next" type="button" aria-label="الصورة التالية">›</button>
-            </div>
-          </div>
-          <div class="service-info"><span>06</span><h3>افتتاحات وفعاليات</h3><p>تجهيزات استقبال وديكورات تناسب علامتك وفعاليتك.</p></div>
-        </article>
-      </div>
-    </section>
-
-    <section class="quote-band">
-      <p>أنت عليك تختار المناسبة…<br><strong>وعلينا نخليها ما تتنسيش.</strong></p>
-      <a class="btn btn-light" href="https://wa.me/966594765036" target="_blank" rel="noopener">ابدأ الحجز</a>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <a class="brand" href="#home"><span class="brand-mark">✦</span><span>بهجة</span></a>
-    <p>نرتّب التفاصيل… لتبقى الذكريات.</p>
-    <span>© <span id="year"></span> جميع الحقوق محفوظة</span>
-  </footer>
-
-  <a class="floating-whatsapp" id="floatingWhatsapp" href="https://wa.me/966594765036" target="_blank" rel="noopener" aria-label="تواصل معنا عبر واتساب">✆</a>
-  <script src="script.js"></script>
+<header class="site-header">
+<a aria-label="العودة للرئيسية" class="brand" href="#home">
+<span data-i18n="brand">مومنتو <b></b></span>
+</a>
+<button aria-expanded="false" aria-label="فتح القائمة" class="menu-toggle" id="menuToggle">☰</button>
+<nav class="main-nav" id="mainNav">
+<a data-i18n="nav_home" href="#home">الرئيسية</a>
+<a data-i18n="nav_about" href="#about">من أنا</a>
+<a data-i18n="nav_services" href="#services">خدماتنا</a>
+<a data-i18n="nav_contact" href="https://wa.me/966594765036" rel="noopener" target="_blank">تواصل معنا</a>
+</nav>
+<button aria-label="Switch language" class="language-toggle" id="languageToggle" type="button">EN</button><a class="header-cta" data-i18n="header_cta" href="https://wa.me/966594765036" rel="noopener" target="_blank">احجز مناسبتك</a>
+</header>
+<main>
+<section aria-label="الواجهة الرئيسية" class="hero" id="home">
+<div class="hero-slides">
+<div class="hero-slide active" style="background-image: url('images/image1.jpg')"></div>
+<div class="hero-slide" style="background-image: url('images/image2.jpeg')"></div>
+<div class="hero-slide" style="background-image: url('images/image3.jpg')"></div>
+</div>
+<div class="hero-overlay"></div>
+<div class="hero-content">
+<span class="eyebrow" data-i18n="hero_eyebrow">نحوّل مناسبتك إلى ذكرى</span>
+<h1 data-i18n="hero_title" data-i18n-html="hero_title">تفاصيل صغيرة…<br/><em>وفرحة كبيرة</em></h1>
+<p data-i18n="hero_desc">تنسيق حفلات وبالونات وديكورات للمناسبات، بتصميم يناسب ذوقك ويخلّي يومك استثنائي.</p>
+<div class="hero-actions">
+<a class="btn btn-primary" data-i18n="hero_primary" href="https://wa.me/966594765036" rel="noopener" target="_blank">اطلب تنسيق مناسبتك</a>
+<a class="btn btn-ghost" data-i18n="hero_secondary" href="#services">اكتشف خدماتنا</a>
+</div>
+</div>
+<div class="slider-controls">
+<button aria-label="الصورة السابقة" id="prevSlide">‹</button>
+<div aria-label="اختيار صورة" class="slider-dots" id="sliderDots"></div>
+<button aria-label="الصورة التالية" id="nextSlide">›</button>
+</div>
+<div class="hero-note" data-i18n="hero_note" data-i18n-html="hero_note">نصنع أجواءً تشبه فرحتك <span>♡</span></div>
+</section>
+<section class="intro section" id="about">
+<div class="intro-image">
+<img alt="تجهيز احتفال وديكورات مناسبة" data-i18n="about_image" src="images/image4.jpg"/>
+<div class="image-stamp"><strong data-i18n="stamp_title">كل فرحة</strong><span data-i18n="stamp_subtitle">لها لمستها</span></div>
+</div>
+<div class="intro-copy">
+<span class="eyebrow" data-i18n="about_eyebrow">أهلاً بك في عالم الفرح</span>
+<h2 data-i18n="about_title" data-i18n-html="about_title"> منسّق مناسبات،<br/><em>وشغفي أصنع لحظات مميزة</em></h2>
+<p data-i18n="about_desc">أهتم بتفاصيل مناسبتك من أول فكرة إلى آخر لمسة. أقدّم تنسيقات بالونات وديكورات وتجهيزات تناسب طبيعة المناسبة وميزانيتك، عشان تعيش اللحظة وتستمتع بفرحتك بدون قلق.</p>
+<ul class="check-list">
+<li data-i18n="about_point1">تصميمات حسب ذوقك وألوانك المفضلة</li>
+<li data-i18n="about_point2">اهتمام بالتفاصيل وترتيب المكان</li>
+<li data-i18n="about_point3">تنسيقات تناسب مختلف المناسبات والميزانيات</li>
+</ul>
+<a class="text-link" data-i18n="about_link" data-i18n-html="about_link" href="https://wa.me/966594765036" rel="noopener" target="_blank">خلّينا نخطط لفرحتك <span>←</span></a>
+</div>
+</section>
+<section class="services section" id="services">
+<div class="section-heading">
+<span class="eyebrow" data-i18n="services_eyebrow">خدماتنا</span>
+<h2 data-i18n="services_title">مناسبتك تستاهل <em>أجمل تنسيق</em></h2>
+<p data-i18n="services_desc">اختار المناسبة، وسيب علينا مهمة تحويل المكان لأجواء مليانة بهجة.</p>
+</div>
+<div class="service-grid">
+<article class="service-card">
+<div class="service-gallery" data-images="images/image5.jpeg|images/image8.jpeg|images/image9.jpg|images/baby1.jpg">
+<img alt="تنسيق عيد ميلاد بالبالونات" class="gallery-image" src="images/image5.jpeg"/>
+<div class="gallery-controls">
+<button aria-label="الصورة السابقة" class="gallery-prev" type="button">‹</button>
+<div class="gallery-dots"></div>
+<button aria-label="الصورة التالية" class="gallery-next" type="button">›</button>
+</div>
+</div>
+<div class="service-info"><span>01</span><h3 data-i18n="service1_title">أعياد الميلاد</h3><p data-i18n="service1_desc">ديكورات وبالونات وثيمات مميزة للكبار والصغار.</p></div>
+</article>
+<article class="service-card">
+<div class="service-gallery" data-images="images/image6.jpg|images/image13.jpg|images/image14.jpg">
+<img alt="تنسيق حفلة تخرج" class="gallery-image" src="images/image6.jpg"/>
+<div class="gallery-controls">
+<button aria-label="الصورة السابقة" class="gallery-prev" type="button">‹</button>
+<div class="gallery-dots"></div>
+<button aria-label="الصورة التالية" class="gallery-next" type="button">›</button>
+</div>
+</div>
+<div class="service-info"><span>02</span><h3 data-i18n="service2_title">حفلات التخرج</h3><p data-i18n="service2_desc">احتفل بإنجازك مع تنسيق يعكس فرحتك وفخرك.</p></div>
+</article>
+<article class="service-card">
+<div class="service-gallery" data-images="images/baloon1.jpeg|images/image10.jpeg|images/image11.jpeg">
+<img alt="تنسيق حفلات ومناسبات" class="gallery-image" src="images/baloon1.jpeg"/>
+<div class="gallery-controls">
+<button aria-label="الصورة السابقة" class="gallery-prev" type="button">‹</button>
+<div class="gallery-dots"></div>
+<button aria-label="الصورة التالية" class="gallery-next" type="button">›</button>
+</div>
+</div>
+<div class="service-info"><span>03</span><h3 data-i18n="service3_title">الخطوبة والمناسبات</h3><p data-i18n="service3_desc">لمسات أنيقة وأجواء جميلة للحظاتكم الخاصة.</p></div>
+</article>
+<article class="service-card">
+<div class="service-gallery" data-images="images/image7.jpg|images/image4.png|images/image12.jpeg">
+<img alt="ديكورات بالونات" class="gallery-image" src="images/image7.jpg"/>
+<div class="gallery-controls">
+<button aria-label="الصورة السابقة" class="gallery-prev" type="button">‹</button>
+<div class="gallery-dots"></div>
+<button aria-label="الصورة التالية" class="gallery-next" type="button">›</button>
+</div>
+</div>
+<div class="service-info"><span>04</span><h3 data-i18n="service4_title">تنسيق البالونات</h3><p data-i18n="service4_desc">أقواس وخلفيات وباقات بالونات بألوان تختارها.</p></div>
+</article>
+<article class="service-card">
+<div class="service-gallery" data-images="images/table1.jpg|images/table2.jpg|images/table3.jpg|images/table 4.jpg">
+<img alt="تجهيز طاولة احتفال" class="gallery-image" src="images/table1.jpg"/>
+<div class="gallery-controls">
+<button aria-label="الصورة السابقة" class="gallery-prev" type="button">‹</button>
+<div class="gallery-dots"></div>
+<button aria-label="الصورة التالية" class="gallery-next" type="button">›</button>
+</div>
+</div>
+<div class="service-info"><span>05</span><h3 data-i18n="service5_title">طاولات الضيافة</h3><p data-i18n="service5_desc">تنسيق طاولات الحلويات والضيافة بشكل جذاب.</p></div>
+</article>
+<article class="service-card">
+<div class="service-gallery" data-images="images/table2.jpg|images/table3.jpg|images/table 4.jpg|images/table 5.jpg">
+<img alt="تجهيز افتتاح وفعالية" class="gallery-image" src="images/table2.jpg"/>
+<div class="gallery-controls">
+<button aria-label="الصورة السابقة" class="gallery-prev" type="button">‹</button>
+<div class="gallery-dots"></div>
+<button aria-label="الصورة التالية" class="gallery-next" type="button">›</button>
+</div>
+</div>
+<div class="service-info"><span>06</span><h3 data-i18n="service6_title">افتتاحات وفعاليات</h3><p data-i18n="service6_desc">تجهيزات استقبال وديكورات تناسب علامتك وفعاليتك.</p></div>
+</article>
+</div>
+</section>
+<section class="quote-band">
+<p data-i18n="quote_text" data-i18n-html="quote_text">أنت عليك تختار المناسبة…<br/><strong>وعلينا نخليها ما تتنسيش.</strong></p>
+<a class="btn btn-light" data-i18n="quote_button" href="https://wa.me/966594765036" rel="noopener" target="_blank">ابدأ الحجز</a>
+</section>
+</main>
+<footer class="site-footer">
+<a class="brand" data-i18n="footer_brand" data-i18n-html="footer_brand" href="#home"><span class="brand-mark">✦</span><span>بهجة</span></a>
+<p data-i18n="footer_text">نرتّب التفاصيل… لتبقى الذكريات.</p>
+<span>© <span id="year"></span> جميع الحقوق محفوظة</span>
+</footer>
+<a aria-label="تواصل معنا عبر واتساب" class="floating-whatsapp" data-i18n="whatsapp_label" href="https://wa.me/966594765036" id="floatingWhatsapp" rel="noopener" target="_blank">✆</a>
+<script src="script.js"></script>
 </body>
 </html>
